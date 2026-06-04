@@ -3,271 +3,160 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>For Amolika ❤️</title>
-
+<title>For Amolika</title>
 <style>
-*{
-margin:0;
-padding:0;
-box-sizing:border-box;
-font-family: 'Segoe UI', sans-serif;
-}
-
+*{margin:0;padding:0;box-sizing:border-box}
 body{
-background:#0f0f0f;
-overflow:hidden;
-color:white;
+font-family:Inter,Arial,sans-serif;
+background:#0f0f14;
+color:#fff;
+overflow-x:hidden;
 }
-
-.screen{
-position:absolute;
-width:100%;
-height:100vh;
+.bg{
+position:fixed;inset:0;
+background:
+radial-gradient(circle at 20% 20%, rgba(255,105,180,.15), transparent 25%),
+radial-gradient(circle at 80% 30%, rgba(255,255,255,.08), transparent 20%),
+radial-gradient(circle at 50% 80%, rgba(255,105,180,.12), transparent 25%),
+#0f0f14;
+z-index:-1;
+}
+.progress{
+position:fixed;top:0;left:0;height:4px;background:#ff7eb6;width:0;z-index:99;
+}
+.section{
+min-height:100vh;
 display:flex;
-justify-content:center;
 align-items:center;
-flex-direction:column;
-padding:30px;
+justify-content:center;
+padding:40px;
 text-align:center;
-opacity:0;
-pointer-events:none;
-transition:1s;
 }
-
-.active{
-opacity:1;
-pointer-events:auto;
-}
-
-h1{
-font-size:3rem;
-margin-bottom:20px;
-}
-
-p{
-font-size:1.3rem;
-line-height:1.8;
-max-width:700px;
-}
-
-.tap{
-position:absolute;
-bottom:40px;
-font-size:14px;
-opacity:.7;
-animation:blink 1.5s infinite;
-}
-
-@keyframes blink{
-50%{opacity:.2;}
-}
-
-.heart{
-position:absolute;
-color:#ff4d88;
-animation:float linear infinite;
-}
-
-@keyframes float{
-from{
-transform:translateY(100vh);
-opacity:1;
-}
-to{
-transform:translateY(-120px);
-opacity:0;
-}
-}
-
-.final{
-font-size:1.2rem;
-white-space:pre-line;
-line-height:2;
+.card{
 max-width:850px;
+padding:40px;
+border:1px solid rgba(255,255,255,.08);
+background:rgba(255,255,255,.05);
+backdrop-filter:blur(12px);
+border-radius:28px;
+box-shadow:0 20px 60px rgba(0,0,0,.35);
 }
-
-.name{
-color:#ff4d88;
+h1{font-size:clamp(2.5rem,8vw,5rem);margin-bottom:20px}
+h2{font-size:clamp(1.8rem,5vw,3rem);margin-bottom:20px;color:#ff9cc8}
+p{font-size:1.15rem;line-height:1.9}
+.small{opacity:.7;margin-top:20px}
+.reveal{opacity:0;transform:translateY(40px);transition:1s}
+.reveal.show{opacity:1;transform:none}
+#typing{white-space:pre-line;text-align:left;line-height:2}
+.heart{
+position:fixed;
+color:#ff8dbf;
+animation:float linear forwards;
+pointer-events:none;
 }
-
+@keyframes float{
+from{transform:translateY(100vh);opacity:1}
+to{transform:translateY(-120px);opacity:0}
+}
 </style>
 </head>
 <body>
+<div class="bg"></div>
+<div class="progress" id="bar"></div>
 
-<div id="hearts"></div>
-
-<div class="screen active">
-<h1>🌸 Hi Amolika 🌸</h1>
-<div class="tap">Tap anywhere</div>
+<section class="section">
+<div class="card reveal">
+<h1>For Amolika ✨</h1>
+<p>Not every story needs an ending. Some are worth remembering simply because they happened.</p>
+<p class="small">Scroll ↓</p>
 </div>
+</section>
 
-<div class="screen">
-<p>
-I made this little page because
-some things are easier to write
-than to say.
-</p>
-<div class="tap">Tap anywhere</div>
-</div>
+<section class="section"><div class="card reveal">
+<h2>Chapter I — The Beginning</h2>
+<p>Some people arrive with noise. Others arrive quietly and somehow leave a bigger impact. You were the second kind.</p>
+</div></section>
 
-<div class="screen">
-<p>
-Maybe this isn't important.
-Maybe you'll forget it.
-But I still wanted to make it.
-</p>
-<div class="tap">Tap anywhere</div>
-</div>
+<section class="section"><div class="card reveal">
+<h2>Chapter II — The Unexpected</h2>
+<p>Nobody plans who becomes important. It happens through ordinary conversations, random moments, and days that later become memories.</p>
+</div></section>
 
-<div class="screen">
-<p>
-There are people we meet,
-and then there are people
-who quietly become memories.
-</p>
-<div class="tap">Tap anywhere</div>
-</div>
+<section class="section"><div class="card reveal">
+<h2>Chapter III — The Difference</h2>
+<p>You probably never noticed it, but some days felt lighter, some smiles came easier, and some moments stayed longer in memory.</p>
+</div></section>
 
-<div class="screen">
-<p>
-The funny thing is,
-they don't even realize
-how much they affected us.
-</p>
-<div class="tap">Tap anywhere</div>
-</div>
+<section class="section"><div class="card reveal">
+<h2>Chapter IV — Gratitude</h2>
+<p>This page isn't here to ask for anything. It's simply a thank you for being part of a chapter worth remembering.</p>
+</div></section>
 
-<div class="screen">
-<p>
-You probably never noticed,
-but some ordinary days
-felt a little better because of you.
-</p>
-<div class="tap">Tap anywhere</div>
-</div>
-
-<div class="screen">
-<p>
-This isn't a confession.
-This isn't a request.
-And it isn't meant to change anything.
-</p>
-<div class="tap">Tap anywhere</div>
-</div>
-
-<div class="screen">
-<p>
-It's simply appreciation.
-For the laughs.
-For the memories.
-For being part of a chapter
-I'll remember.
-</p>
-<div class="tap">Tap anywhere</div>
-</div>
-
-<div class="screen">
-<div class="final" id="type"></div>
-</div>
+<section class="section"><div class="card reveal">
+<h2>Final Letter</h2>
+<div id="typing"></div>
+</div></section>
 
 <script>
+const reveals=document.querySelectorAll('.reveal');
+const io=new IntersectionObserver(entries=>{
+entries.forEach(e=>{
+if(e.isIntersecting)e.target.classList.add('show');
+});
+},{threshold:.2});
+reveals.forEach(r=>io.observe(r));
 
-const screens=document.querySelectorAll('.screen');
-let current=0;
-
-document.body.addEventListener('click',()=>{
-
-if(current<screens.length-1){
-screens[current].classList.remove('active');
-current++;
-screens[current].classList.add('active');
-
-if(current===screens.length-1){
-startTyping();
-}
-}
-
+window.addEventListener('scroll',()=>{
+const h=document.documentElement;
+const sc=(h.scrollTop)/(h.scrollHeight-h.clientHeight)*100;
+document.getElementById('bar').style.width=sc+'%';
 });
 
-const message=`Dear Amolika,
+const msg=`Dear Amolika,
 
-I don't know where life will take us from here.
+If this page has reached you, then perhaps it has already done its job.
 
-Maybe our paths stay connected.
-Maybe they don't.
+There are things that become more valuable with time:
+a photograph,
+a place,
+a memory.
 
-But I wanted to leave behind
-a small reminder.
+And sometimes, a person.
 
-You mattered.
+You may never fully realize how many ordinary moments became meaningful simply because you were part of them.
 
-More than you know.
+This isn't about holding on.
+It's about appreciating something genuine.
 
+Thank you for the memories.
 Thank you for the conversations.
-Thank you for the smiles.
-Thank you for the moments that made
-ordinary days feel different.
+Thank you for being part of a story I will always remember fondly.
 
-No expectations.
+Wishing you happiness, success, and every good thing life has to offer.
 
-No pressure.
-
-Just something I wanted you to know.
-
-Take care of yourself.
-
-And keep smiling. ❤️
-
-— Kartikey`;
-
-let started=false;
-
-function startTyping(){
-
-if(started) return;
-started=true;
+— Kartikey ❤️`;
 
 let i=0;
-
 function type(){
-
-if(i<message.length){
-document.getElementById("type").innerHTML+=message.charAt(i);
+if(i<msg.length){
+document.getElementById('typing').textContent+=msg.charAt(i);
 i++;
-setTimeout(type,45);
+setTimeout(type,25);
 }
-
 }
+setTimeout(type,1200);
 
-type();
-
+function heart(){
+const h=document.createElement('div');
+h.className='heart';
+h.innerHTML='❤';
+h.style.left=Math.random()*100+'vw';
+h.style.fontSize=(12+Math.random()*24)+'px';
+h.style.animationDuration=(5+Math.random()*6)+'s';
+document.body.appendChild(h);
+setTimeout(()=>h.remove(),11000);
 }
-
-function createHeart(){
-
-const heart=document.createElement("div");
-
-heart.classList.add("heart");
-
-heart.innerHTML="❤";
-
-heart.style.left=Math.random()*100+"%";
-
-heart.style.fontSize=(10+Math.random()*30)+"px";
-
-heart.style.animationDuration=(5+Math.random()*8)+"s";
-
-document.body.appendChild(heart);
-
-setTimeout(()=>{
-heart.remove();
-},12000);
-
-}
-
-setInterval(createHeart,300);
-
+setInterval(heart,350);
 </script>
-
 </body>
 </html>
